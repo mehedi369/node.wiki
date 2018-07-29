@@ -7,14 +7,14 @@
 3. **Why node.js is so popular?**
 > Node.js is so popular because of it's event-driven functionality. You know what everything is a event like a mousePressed, input, close, open, read, write etc. So, being a event driven system node is so, popular. Node also use non-blocking I/O(Input/Output) which is pretty nice feature. 
 `Example of non-blocking:`
-``let getUser = require('./getUser');`
+`let getUser = require('./getUser');`
  `getUser("123", function(user1){`
     `console.log('user1', user1);`
 `});`
  `getUser("123", function(user1){`
     `console.log('user1', user1);`
 `});`
-`let sum = 2 + 1`
-`console.log("The sum is " + sum)`
-`
+`let sum = 2 + 1;`
+`console.log("The sum is " + sum);`
+
 4. ****
